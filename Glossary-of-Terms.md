@@ -34,12 +34,12 @@ A group is a collection of users who meet a similar set of criteria.  Groups fal
 ### Entitlements
 An entitlement is an extra level of provisioning which enables functionality which would not otherwise be enabled for a particular user.  For example, access to 'Wifi', or 'VPN' could be considered to be entitlements.  
 
-Entitlements are assigned by groups and are provisioned against system by way of the account(s).  For example, consider the scenario below:
-'Jane Doe' is added to the 'Student' Group
-The student group is configured such that all members are granted access to the 'Student Wifi' entitlement.
-The 'Student Wifi' entitlement is provisioned against the 'Active Directory' system.
-'Jane Doe' does not yet have an account in the 'Active Directory' system.
-IAMBing automatically provisions a new account for 'Jane Doe' as 'jdoe' within the 'Active Directory' system, and adds the affiliated entitlement to that account.
+Entitlements are assigned by groups and are provisioned against systems by way of the account(s).  For example, consider the scenario below:
+1. 'Jane Doe' is added to the 'Student' Group
+2. The student group is configured such that all members are granted access to the 'Student Wifi' entitlement.
+3. The 'Student Wifi' entitlement is provisioned against the 'Active Directory' system.
+4. 'Jane Doe' does not yet have an account in the 'Active Directory' system.
+5. IAMBing automatically provisions a new account for 'Jane Doe' as 'jdoe' within the 'Active Directory' system, and adds the affiliated entitlement to that account.
 
 * Note that if a user already has one or more pre-existing active accounts in a system for which an entitlement has been added, all existing accounts within that system will be updated to reflect the new entitlement.
 * Note that if a user already has a pre-existing account which has been disabled in a system for which an entitlement has been added, that account will be re-enabled and updated to reflect the new entitlement.
