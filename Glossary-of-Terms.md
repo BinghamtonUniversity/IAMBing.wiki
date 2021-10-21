@@ -51,3 +51,5 @@ A primary affiliation is the singular affiliation which best describes a particu
 * student
 
 In this case, if the staff affiliation is ranked higher than the student affiliation, this user's primary affiliation would be 'staff'
+
+Notably, in the event where a user has multiple accounts within a given system, ALL accounts will be updated to reflect this user's singular primary affiliation.  **It is not possible to have two accounts associated with the same user, which have different primary affiliations.** 
