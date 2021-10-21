@@ -5,6 +5,11 @@ Users are generally considered to be people who exist in the real world, with na
 
 In certain scenarios, a "user" may be created to reflect a department or some alternative entity which does not reflect an actual person.  While this implementation of the user functionality is not encouraged, it may be necessary to retain compatibility with department level "shared" accounts which should not inherit the entitlements of any individual within that particular department.  Example: the "artdepartment" and "artdepartment@binghamton.edu" accounts may be tied to an "Art Department" user, which is specifically created maintain and track those particular accounts.
 
+### Sponsored Users
+A user may become 'sponsored', in the event where that user is specifically tied to some other user for sponsorship.  For example, in the situation where there exists an 'Art Department' user, it may be preferred that the 'Art Department' user be sponsored by the 'Jane Doe' user (in this case an actual person).
+
+While a user can only be **sponsored** by a single user, a given user may **sponsor** several different users.    
+
 ### Systems
 A system is an entity into which an account may be provisioned, and user may log into.  The following are some examples of Systems:
 * Active Directory
