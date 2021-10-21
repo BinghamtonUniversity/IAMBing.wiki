@@ -39,3 +39,5 @@ IAMBing automatically provisions a new account for 'Jane Doe' as 'jdoe' within t
 * Note that if a user already has one or more pre-existing active accounts in a system for which an entitlement has been added, all existing accounts within that system will be updated to reflect the new entitlement.
 * Note that if a user already has a pre-existing account which has been disabled in a system for which an entitlement has been added, that account will be re-enabled and updated to reflect the new entitlement.
 
+For more information about Entitlements, visit the [Understanding Entitlements](Understanding-Entitlements) document within this wiki.
+
