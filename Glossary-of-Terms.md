@@ -41,3 +41,13 @@ IAMBing automatically provisions a new account for 'Jane Doe' as 'jdoe' within t
 
 For more information about Entitlements, visit the [Understanding Entitlements](Understanding-Entitlements) document within this wiki.
 
+### Affiliations
+An affiliation is a role to which a particular user may be associated.  Affiliations are applied to users via groups, such that each group may apply one or no affiliations.  For example, the 'Student' group may be configured such that all members of that group gain the 'student' affiliation.  Affiliations, like groups, are cumulative, and any given user may have several different affiliations.  
+
+### Primary Affiliation
+A primary affiliation is the singular affiliation which best describes a particular user.  Primary affiliations are calculated based on a group hierarchy, which places certain affiliations above and below the others.  For example, a user might have the following affiliations:
+
+* staff
+* student
+
+In this case, if the staff affiliation is ranked higher than the student affiliation, this user's primary affiliation would be 'staff'
