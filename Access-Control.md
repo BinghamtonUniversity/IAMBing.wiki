@@ -2,7 +2,7 @@
 |--------------------|----------|---------|---------|------------|--------|
 | Google Account     | x        | x       | x       |            | ?      |
 | BU Account         | x        | x       | x       | x          |        |
-| 2FA                | x        | x       | x       |            | ?      |
+| Enforce 2FA        | x        | x       | x       |            | ?      |
 | Student Wifi       | x        |         |         |            |        |
 | Employee Wifi      | Request  | x       | x       |            |        |
 | Student VPN        | x        |         |         |            |        |
